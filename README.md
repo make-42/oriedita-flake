@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **This flake has been consolidated into [make-42/kura](https://github.com/make-42/kura)** and is archived: it gets no further updates.
+>
+> ```sh
+> nix run github:make-42/kura#oriedita
+> ```
+>
+> As a flake input, use `github:make-42/kura` and its `oriedita` package.
+>
+> This repository no longer builds from a clean store (stale Maven hash); it is fixed in kura.
+
 # oriedita-flake
 
 [![Build](https://github.com/make-42/oriedita-flake/actions/workflows/build.yml/badge.svg)](https://github.com/make-42/oriedita-flake/actions/workflows/build.yml)
